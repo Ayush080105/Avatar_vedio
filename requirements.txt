@@ -1,0 +1,12 @@
+librosa==0.8.1
+numpy==1.23.5
+opencv-contrib-python
+opencv-python
+torch
+torchvision
+tqdm
+numba
+fastapi
+python-multipart
+uvicorn
+resampy==0.4.3
